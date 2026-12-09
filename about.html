@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Calamity Awareness: our mission to help communities in Cebu City, Lapu-Lapu City, and Mandaue City prepare for disasters.">
+  <title>About Us | Calamity Awareness</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .about-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: stretch; }
+    .team-card { text-align: center; }
+    .team-card img { width: 100%; aspect-ratio: 1 / 1; height: auto; object-fit: cover; object-position: top; border-radius: 12px; display: block; margin: 0 0 14px; background: #dce8ed; }
+    .team-card h3 { margin: 0 0 4px; }
+    .team-card .role { color: #176b87; font-weight: 700; font-size: 14px; margin: 0 0 6px; }
+    .team-card .work { color: #617482; font-size: 13px; margin: 0; }
+    @media (max-width: 900px) { .about-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"> CALAMITY AWARENESS</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+  <main class="container">
+    <div class="page-top">
+      <a class="back-link" href="index.html">← Back to Home</a>
+      <p class="eyebrow">The team and about us</p>
+      <h1 class="page-title">About Calamity Awareness</h1>
+      <p class="page-lead">A simple guide to help families and communities understand disasters and prepare before they happen.</p>
+    </div>
+    <div class="content-grid">
+      <section class="panel">
+        <h2>Who We Are</h2>
+        <p>Calamity Awareness is an educational website created to help people learn about common disasters in the Philippines, including El Niño, Typhoon Odette, earthquakes, and floods.<br><br>Each page explains what the calamity is, what effects it may have, and what practical steps people can take to stay safe. We also provide emergency contact numbers so help is easy to find when it is needed most.<br><br>Our focus is on three major cities in Metro Cebu: Cebu City, Lapu-Lapu City, and Mandaue City.</p>
+      </section>
+      <aside>
+        <section class="panel">
+          <h2>Our Mission</h2>
+          <p>To spread knowledge that saves lives by making disaster information clear, easy to read, and useful for everyone.</p>
+        </section>
+        <section class="panel">
+          <h2>What You Will Find</h2>
+          <ul><li>Easy-to-read disaster information</li><li>Possible consequences of each calamity</li><li>Preparation tips</li><li>Emergency hotlines for each city</li></ul>
+        </section>
+      </aside>
+    </div>
+
+
+    <section class="hotline-section">
+      <div class="section-heading">
+        <h2>Meet the Team</h2>
+        <p>The people who made this website.</p>
+      </div>
+      <div class="about-grid">
+        <article class="hotline-card team-card">
+          <img src="images/nicolai.jpg" alt="Nicolai Bactol">
+          <h3>Nicolai Bactol</h3>
+          <p class="role">Website Administrator / Manager</p>
+          <p class="work">Worked on: CSS (style.css)</p>
+        </article>
+        <article class="hotline-card team-card">
+          <img src="images/luega.jpg" alt="Brent Ruish Luega">
+          <h3>Brent Ruish Luega</h3>
+          <p class="role">Website Designer</p>
+          <p class="work">Worked on: Calamity pages (El Niño, Typhoon Odette, Earthquake, Flood)</p>
+        </article>
+        <article class="hotline-card team-card">
+          <img src="images/rodge.jpg" alt="RodgeJantzen M. Labor">
+          <h3>RodgeJantzen M. Labor</h3>
+          <p class="role">Website Developer</p>
+          <p class="work">Worked on: Home page (index.html) and About Us page (about.html)</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="hotline-section">
+      <div class="section-heading">
+        <h2>Our Sources</h2>
+        <p>Information on this site is based on official government agencies.</p>
+      </div>
+      <div class="about-grid">
+        <article class="hotline-card"><h3>PAGASA</h3><p>Weather, flood, and El Niño information.</p><p class="source-note"><a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener">pagasa.dost.gov.ph</a></p></article>
+        <article class="hotline-card"><h3>PHIVOLCS</h3><p>Earthquake and volcano information.</p><p class="source-note"><a href="https://www.phivolcs.dost.gov.ph/" target="_blank" rel="noopener">phivolcs.dost.gov.ph</a></p></article>
+        <article class="hotline-card"><h3>NDRRMC</h3><p>National disaster data and response updates.</p><p class="source-note"><a href="https://ndrrmc.gov.ph/" target="_blank" rel="noopener">ndrrmc.gov.ph</a></p></article>
+      </div>
+    </section>
+
+    <div class="notice"><strong>Please note:</strong> This website is for learning only. Always follow the latest instructions from your local authorities. In an immediate emergency, call <strong>911</strong>.</div>
+  </main>
+  <footer class="site-footer"><p><strong>BE ALERT. BE PREPARED. STAY SAFE.</strong></p><p>Calamity Awareness</p></footer>
+</body>
+</html>

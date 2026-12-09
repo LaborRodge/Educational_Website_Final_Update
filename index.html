@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about calamities, their effects, safety tips, and emergency contacts for Cebu City, Lapu-Lapu City, and Mandaue City.">
+  <title>Calamity Awareness | Be Prepared</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"> CALAMITY AWARENESS</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="#calamities">Calamities</a>
+      <a href="#locations">Coverage Areas</a>
+    </nav>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Knowledge saves lives</p>
+      <h1>Be Ready Before<br>Disaster Strikes.</h1>
+      <p>Learn about common calamities, understand their effects, and discover practical ways to keep yourself and your community safe.</p>
+    </div>
+  </section>
+  <main class="container">
+    <section id="calamities">
+      <div class="section-heading">
+        <h2>Explore the Calamities</h2>
+        <p>Select a topic to read its story, possible consequences, and preparation tips.</p>
+      </div>
+      <div class="disaster-grid">
+        <a class="disaster-card" href="elnino.html">
+          <img src="images/elnino.jpeg" alt="Dry land during El Niño">
+          <div class="card-body"><h3>🌞 El Niño</h3><p>Extreme heat, reduced rainfall, and water shortages.</p></div>
+        </a>
+        <a class="disaster-card" href="odette.html">
+          <img src="images/typhoon.jpeg" alt="Typhoon weather">
+          <div class="card-body"><h3>🌀 Typhoon Odette</h3><p>The impact of a powerful tropical cyclone.</p></div>
+        </a>
+        <a class="disaster-card" href="earthquake.html">
+          <img src="images/earthquake.jpeg" alt="Earthquake damaged structure">
+          <div class="card-body"><h3>🌎 Earthquake</h3><p>Ground shaking, structural damage, and safety actions.</p></div>
+        </a>
+        <a class="disaster-card" href="flood.html">
+          <img src="images/floods.jpeg" alt="Flooded road">
+          <div class="card-body"><h3>🌊 Flood</h3><p>Rising water, flood risks, and evacuation guidance.</p></div>
+        </a>
+      </div>
+    </section>
+    <section class="panel" id="locations" style="margin-top:30px">
+      <h2>📍 Local Coverage Areas</h2>
+      <p>This website provides emergency contact information for three major cities in Metro Cebu:</p>
+      <div class="location-strip">
+        <button onclick="openPopup('cebu')">Cebu City</button>
+        <button onclick="openPopup('lapu')">Lapu-Lapu City</button>
+        <button onclick="openPopup('mandaue')">Mandaue City</button>
+      </div>
+      <p class="hint">Tap a city to see its emergency numbers.</p>
+    </section>
+    <div class="notice"><strong>BE PREPARED.</strong><br>Keep an emergency bag ready, monitor official announcements, and follow evacuation instructions. In an immediate emergency, call <strong>911</strong>.</div>
+  </main>
+
+  <dialog class="popup" id="cebu">
+    <h3>📍 Cebu City</h3>
+    <p><strong>National Emergency:</strong> <span class="phone">911</span></p>
+    <p><strong>Cebu City DRRMO / Command Center:</strong></p>
+    <p class="phone">0932-537-7770</p>
+    <p class="phone">0917-839-9896</p>
+    <p class="source-note">Source: <a href="https://www.cebucity.gov.ph/wp-content/uploads/2023/11/ccdrrmo-disaster-CITIZENS-CHARTER-2-revised-2022-FINAL-1.pdf" target="_blank" rel="noopener">Cebu City DRRMO Citizen's Charter</a></p>
+    <button class="popup-close" onclick="this.closest('dialog').close()">Close</button>
+  </dialog>
+  <dialog class="popup" id="lapu">
+    <h3>📍 Lapu-Lapu City</h3>
+    <p><strong>National Emergency:</strong> <span class="phone">911</span></p>
+    <p><strong>City CDRRMO / Rescue:</strong></p>
+    <p class="phone">0999-972-1111</p>
+    <p class="phone">0917-849-4709</p>
+    <p class="source-note">Source: <a href="https://lapulapucitygov.ph/emergency-assistance" target="_blank" rel="noopener">Lapu-Lapu City Emergency Assistance</a></p>
+    <button class="popup-close" onclick="this.closest('dialog').close()">Close</button>
+  </dialog>
+  <dialog class="popup" id="mandaue">
+    <h3>📍 Mandaue City</h3>
+    <p><strong>National Emergency:</strong> <span class="phone">911</span></p>
+    <p><strong>Command Center / DRRMO:</strong></p>
+    <p class="phone">(032) 383-1658</p>
+    <p class="phone">0917-111-6633</p>
+    <p class="phone">0938-476-5461</p>
+    <p><strong>City Emergency:</strong> <span class="phone">(032) 230-4500</span></p>
+    <p class="source-note">Source: <a href="https://www.mandauecity.gov.ph/emergency-hotlines" target="_blank" rel="noopener">Mandaue City Emergency Hotlines</a></p>
+    <button class="popup-close" onclick="this.closest('dialog').close()">Close</button>
+  </dialog>
+  <p class="source-note" style="text-align:center">Emergency numbers may change. If a line does not connect, call 911.</p>
+
+  <script>
+    function openPopup(id) { document.getElementById(id).showModal(); }
+    // Click outside the box to close
+    document.querySelectorAll('dialog.popup').forEach(function (d) {
+      d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+    });
+  </script>
+  <footer class="site-footer"><p><strong>CALAMITY AWARENESS</strong></p><p>Learn today. Prepare today. Protect tomorrow.</p></footer>
+</body>
+</html>
